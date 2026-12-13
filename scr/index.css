@@ -1,0 +1,343 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Poppins', sans-serif;
+  color: #f8f2e8;
+  background: #08070b;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 15% 10%, #3b263d55, transparent 40%),
+    radial-gradient(ellipse at 90% 65%, #8a641b20, transparent 35%),
+    #08070b;
+}
+
+button, input { font: inherit; }
+
+button {
+  cursor: pointer;
+  color: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.app::before {
+  content: "✦  ·  ✧     ✨       ·     ✦";
+  position: fixed;
+  top: 20%;
+  right: 5%;
+  color: #d6b66a55;
+  font-size: 28px;
+  letter-spacing: 18px;
+  pointer-events: none;
+  animation: sparkle 4s infinite alternate;
+}
+
+@keyframes sparkle {
+  from { opacity: .2; transform: translateY(0); }
+  to { opacity: .9; transform: translateY(-12px); }
+}
+
+.topbar {
+  max-width: 1050px;
+  margin: auto;
+  padding: 22px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #c5a65a33;
+}
+
+.brand { display: flex; align-items: center; gap: 12px; }
+
+.brand-icon {
+  color: #e7c66e;
+  background: #d2a94b18;
+  border: 1px solid #d2a94b55;
+  padding: 12px;
+  border-radius: 15px;
+}
+
+.brand h1 {
+  font-size: 17px;
+  letter-spacing: 3px;
+  margin: 0;
+  color: #e8cb83;
+}
+
+.brand small {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #a99c88;
+}
+
+.theme-button {
+  background: #211b23;
+  border: 1px solid #9d824d66;
+  border-radius: 50%;
+  padding: 11px;
+  color: #e5c67b;
+}
+
+.main {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px 22px;
+}
+
+.welcome {
+  padding: 30px 5px 25px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #d6b66a;
+}
+
+.welcome h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 8vw, 62px);
+  line-height: 1.12;
+  margin: 18px 0;
+}
+
+.welcome h2 span {
+  background: linear-gradient(100deg, #fff1bf, #d7ac4d, #fff0bd);
+  color: transparent;
+  background-clip: text;
+}
+
+.welcome p, .muted {
+  color: #aaa0a8;
+  font-size: 13px;
+}
+
+.mobile-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  overflow-x: auto;
+  padding: 12px 0;
+  margin: 10px 0 25px;
+  border-top: 1px solid #c5a65a33;
+  border-bottom: 1px solid #c5a65a33;
+}
+
+.mobile-nav button {
+  border: none;
+  background: transparent;
+  color: #9d929e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px;
+  padding: 8px;
+  white-space: nowrap;
+}
+
+.mobile-nav button.active {
+  color: #e6c574;
+}
+
+.quote-card, .section, .fun-card {
+  background: linear-gradient(140deg, #1b171f, #100e13);
+  border: 1px solid #b18b453d;
+  border-radius: 20px;
+  padding: 23px;
+  margin: 20px 0;
+  box-shadow: 0 12px 35px #0008;
+}
+
+.quote-card > svg, .section h3 svg {
+  color: #e4c16e;
+  vertical-align: middle;
+}
+
+.quote-card p {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  color: #f2d99b;
+}
+
+.quote-card button, .fun-card button {
+  background: linear-gradient(100deg, #927035, #e1c27b);
+  border: 0;
+  border-radius: 30px;
+  color: #17100a;
+  padding: 10px 19px;
+  font-weight: 600;
+}
+
+.section h3 {
+  color: #e5ca8d;
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.feature-grid button {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 9px;
+  padding: 20px;
+  border: 1px solid #b18b453d;
+  border-radius: 15px;
+  background: #211b23;
+}
+
+.feature-grid button svg {
+  color: #e3c275;
+}
+
+.feature-grid strong { font-size: 14px; }
+.feature-grid small { color: #a99eac; font-size: 11px; }
+
+.mood-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mood-row button, .mood-grid button {
+  border: 1px solid #b18b4544;
+  background: #211b23;
+  border-radius: 13px;
+  padding: 12px;
+  min-width: 65px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.mood-row span, .mood-grid span { font-size: 25px; }
+.mood-row small { font-size: 10px; }
+
+.selected {
+  border-color: #e7c66e !important;
+  background: #92703544 !important;
+}
+
+.success { color: #e6cb87; font-size: 13px; }
+
+.mood-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.chat-box {
+  height: 300px;
+  overflow-y: auto;
+  background: #0c0a0f;
+  border: 1px solid #b18b453d;
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.bubble {
+  padding: 12px;
+  border-radius: 14px;
+  max-width: 85%;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.bubble.bot {
+  background: #29212e;
+  align-self: flex-start;
+}
+
+.bubble.user {
+  background: #795d2e;
+  align-self: flex-end;
+}
+
+.chat-form {
+  display: flex;
+  gap: 8px;
+}
+
+.chat-form input {
+  min-width: 0;
+  flex: 1;
+  background: #211b23;
+  border: 1px solid #b18b4555;
+  color: white;
+  padding: 13px;
+  border-radius: 12px;
+  outline: none;
+}
+
+.chat-form button {
+  background: #c5a45c;
+  border: 0;
+  color: #120e09;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.fun-card {
+  text-align: center;
+}
+
+.fun-card > span { font-size: 35px; }
+.fun-card h3 { margin-bottom: 5px; }
+.fun-card p { color: #aaa0a8; font-size: 13px; }
+
+.profile { text-align: center; }
+
+.avatar {
+  font-size: 55px;
+  padding: 20px;
+}
+
+.profile-info {
+  background: #211b23;
+  border-radius: 14px;
+  padding: 10px 18px;
+  text-align: left;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #d6b66a;
+  font-size: 12px;
+  border-top: 1px solid #c5a65a33;
+}
+
+@media (min-width: 700px) {
+  .feature-grid { grid-template-columns: repeat(4, 1fr); }
+  .main { padding-top: 55px; }
+}
+
+@media (max-width: 380px) {
+  .mobile-nav button { font-size: 9px; padding: 6px 4px; }
+  .brand h1 { font-size: 14px; }
+}
